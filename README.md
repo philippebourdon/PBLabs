@@ -10,10 +10,10 @@ Unraid Community Applications templates maintained by Philippe Bourdon (PBLabs).
 
 ## Install
 
-Search for **Gridironarr** in the Apps tab of Unraid (Community Applications).
+**Unraid Community Apps is coming soon.** Until the listing appears, add the Docker container manually.
 The step-by-step guide covers the folders, the download client category and
 every setup screen:
-[Install Gridironarr on Unraid](https://github.com/philippebourdon/Gridironarr/blob/gridironarr/docs/install/unraid.md).
+[Manual setup on Unraid](https://github.com/philippebourdon/Gridironarr/blob/gridironarr/docs/install/unraid.md).
 
 ## Watch in Plex with NFLMeta for Plex
 

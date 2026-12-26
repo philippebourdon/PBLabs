@@ -24,6 +24,7 @@ A free NFLMeta API key is required (https://nflmeta.org/sign-up). Usenet only: S
   <Requires>A free NFLMeta API key (https://nflmeta.org/sign-up), SABnzbd or NZBGet, and at least one Usenet (Newznab) indexer. The container runs as nobody:users (99:100), so the NFL library and downloads shares must be writable by that user. Optional: Plex Media Server, ideally with the NFLMeta for Plex agent (server 1.43.0 or newer).</Requires>
   <Changes>
 ### 2026-12-26
+- 0.1.1 identifies Unraid on existing NFLMeta catalog and schedule requests. No extra request or device identifier is needed.
 - First Community Applications release.
 - Setup wizard for the NFLMeta key, NFL library, SABnzbd or NZBGet category, indexers and Plex.
 - Pick seasons, teams, weeks or single games; nothing downloads until you pick.
@@ -33,6 +34,7 @@ A free NFLMeta API key is required (https://nflmeta.org/sign-up). Usenet only: S
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/14-season-week-games.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/18-interactive-search.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/02-setup-nflmeta.png</Screenshot>
+  <Config Name="Platform" Target="GRIDIRONARR_PLATFORM" Default="unraid" Mode="" Description="Identify this container as Unraid in existing NFLMeta requests." Type="Variable" Display="advanced-hide" Required="false" Mask="false">unraid</Config>
   <Config Name="Web UI port" Target="9191" Default="9191" Mode="tcp" Description="Port for the Gridironarr web interface." Type="Port" Display="always" Required="true" Mask="false">9191</Config>
   <Config Name="NFL library" Target="/library" Default="/mnt/user/media/NFL" Mode="rw" Description="Your NFL recordings folder, the same one your Plex NFL library uses. If you already have NFL recordings, choose that folder so Gridironarr recognizes them (Rename all can bring their names in line). Choose an empty folder to start fresh. Must be readable and writable by nobody:users (99:100)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/media/NFL</Config>
   <Config Name="Downloads" Target="/downloads" Default="/mnt/user/downloads" Mode="rw" Description="The same downloads share your SABnzbd or NZBGet container uses (usually /mnt/user/downloads). Give both containers the same container path, /downloads, so Gridironarr sees finished games where the client reports them. Setup checks the folder for the Gridironarr category and offers a fix if the paths differ." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/downloads</Config>

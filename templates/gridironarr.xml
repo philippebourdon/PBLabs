@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>gridironarr</Name>
+  <Repository>ghcr.io/philippebourdon/gridironarr:latest</Repository>
+  <Registry>https://github.com/philippebourdon/Gridironarr/pkgs/container/gridironarr</Registry>
+  <Network>bridge</Network>
+  <Shell>bash</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/philippebourdon/Gridironarr/issues</Support>
+  <Project>https://github.com/philippebourdon/Gridironarr</Project>
+  <ReadMe>https://github.com/philippebourdon/Gridironarr/blob/gridironarr/docs/install/unraid.md</ReadMe>
+  <Overview>Gridironarr records NFL games for your Plex server. Pick seasons, teams, weeks or single games. Gridironarr finds each game on your Usenet indexers, sends it to SABnzbd or NZBGet, then renames and moves the finished recording into your NFL library. Nothing downloads until you pick games, and you can also search a game's releases and choose one yourself.
+
+For the best Plex experience, set your NFL library's agent to NFLMeta for Plex (https://nflmeta.org/plex). It is included with the free NFLMeta plan, uses the same API key, and adds season posters, matchups, final scores, game recaps, players and coaches, and playoff and Super Bowl artwork. Gridironarr already names recordings the way the agent expects. Requires Plex Media Server 1.43.0 or newer.
+
+A free NFLMeta API key is required (https://nflmeta.org/sign-up). Usenet only: SABnzbd or NZBGet with at least one Newznab indexer; torrents are not supported. Gridironarr is a GPLv3 fork of Sonarr and is not affiliated with the NFL, Plex or the Sonarr project.</Overview>
+  <Category>Downloaders: MediaApp:Video</Category>
+  <WebUI>http://[IP]:[PORT:9191]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/philippebourdon/PBLabs/main/templates/gridironarr.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/philippebourdon/PBLabs/main/gridironarr.png</Icon>
+  <ExtraSearchTerms>nfl football gridiron sonarr usenet sabnzbd nzbget plex nflmeta sports recordings pblabs</ExtraSearchTerms>
+  <License>GPL-3.0</License>
+  <MinVer>6.12.0</MinVer>
+  <Requires>A free NFLMeta API key (https://nflmeta.org/sign-up), SABnzbd or NZBGet, and at least one Usenet (Newznab) indexer. The container runs as nobody:users (99:100), so the NFL library and downloads shares must be writable by that user. Optional: Plex Media Server, ideally with the NFLMeta for Plex agent (server 1.43.0 or newer).</Requires>
+  <Changes>
+### 2026-12-26
+- First Community Applications release.
+- Setup wizard for the NFLMeta key, NFL library, SABnzbd or NZBGet category, indexers and Plex.
+- Pick seasons, teams, weeks or single games; nothing downloads until you pick.
+- Interactive release search for each game, and Rename all for existing recordings.
+  </Changes>
+  <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/12-nfl-seasons.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/14-season-week-games.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/18-interactive-search.png</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/02-setup-nflmeta.png</Screenshot>
+  <Config Name="Web UI port" Target="9191" Default="9191" Mode="tcp" Description="Port for the Gridironarr web interface." Type="Port" Display="always" Required="true" Mask="false">9191</Config>
+  <Config Name="NFL library" Target="/library" Default="/mnt/user/media/NFL" Mode="rw" Description="Your NFL recordings folder, the same one your Plex NFL library uses. If you already have NFL recordings, choose that folder so Gridironarr recognizes them (Rename all can bring their names in line). Choose an empty folder to start fresh. Must be readable and writable by nobody:users (99:100)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/media/NFL</Config>
+  <Config Name="Downloads" Target="/downloads" Default="/mnt/user/downloads" Mode="rw" Description="The same downloads share your SABnzbd or NZBGet container uses (usually /mnt/user/downloads). Give both containers the same container path, /downloads, so Gridironarr sees finished games where the client reports them. Setup checks the folder for the Gridironarr category and offers a fix if the paths differ." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/downloads</Config>
+  <Config Name="App data" Target="/config" Default="/mnt/user/appdata/gridironarr" Mode="rw" Description="Settings, database, backups and the NFLMeta key. You create your own account on the first visit." Type="Path" Display="advanced-hide" Required="true" Mask="false">/mnt/user/appdata/gridironarr</Config>
+</Container>

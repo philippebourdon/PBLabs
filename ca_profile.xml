@@ -1,6 +1,6 @@
 <?xml version="1.0"?>
 <CommunityApplications>
-  <Profile>PBLabs is Philippe Bourdon's lab for self-hosted media tools. Its first app, Gridironarr, records NFL games on your own server: it uses NFLMeta for schedules, game names and artwork, finds games on your Usenet indexers and sends them to SABnzbd or NZBGet. Pair it with NFLMeta for Plex (https://nflmeta.org/plex) for season posters, matchups, scores and recaps in Plex. Gridironarr is a GPLv3 fork of Sonarr.</Profile>
+  <Profile>PBLabs is Philippe Bourdon's lab for self-hosted media tools. Gridironarr is a Sonarr fork for NFL games. Follow a team or an entire season, manage your Usenet downloads and organize your Plex library by season and week. The optional NFLMeta for Plex agent adds posters, scores and game recaps.</Profile>
   <Icon>https://raw.githubusercontent.com/philippebourdon/PBLabs/main/pblabs.png</Icon>
   <WebPage>https://github.com/philippebourdon/PBLabs</WebPage>
   <Forum>https://github.com/philippebourdon/Gridironarr/issues</Forum>

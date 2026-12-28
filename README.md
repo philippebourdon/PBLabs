@@ -6,7 +6,7 @@ Unraid Community Applications templates maintained by Philippe Bourdon (PBLabs).
 
 | App | Template | What it does |
 | --- | --- | --- |
-| <img src="gridironarr.png" width="32" alt=""> [Gridironarr](https://github.com/philippebourdon/Gridironarr) | [templates/gridironarr.xml](templates/gridironarr.xml) | Records NFL games with SABnzbd or NZBGet and files them into your Plex NFL library. |
+| <img src="gridironarr.png" width="32" alt=""> [Gridironarr](https://github.com/philippebourdon/Gridironarr) | [templates/gridironarr.xml](templates/gridironarr.xml) | A Sonarr fork for NFL games. Follow teams, manage Usenet downloads and organize your Plex library. |
 
 ## Install
 

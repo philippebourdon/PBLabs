@@ -9,16 +9,20 @@
   <Support>https://github.com/philippebourdon/Gridironarr/issues</Support>
   <Project>https://github.com/philippebourdon/Gridironarr</Project>
   <ReadMe>https://github.com/philippebourdon/Gridironarr/blob/gridironarr/docs/install/unraid.md</ReadMe>
-  <Overview>Gridironarr records NFL games for your Plex server. Pick seasons, teams, weeks or single games. Gridironarr finds each game on your Usenet indexers, sends it to SABnzbd or NZBGet, then renames and moves the finished recording into your NFL library. Nothing downloads until you pick games, and you can also search a game's releases and choose one yourself.
+  <Overview>Gridironarr is a Sonarr fork for NFL football. Follow your favorite team, pick individual games or manage a whole season on Unraid. It organizes game files by season and week, ready for Plex.
 
-For the best Plex experience, set your NFL library's agent to NFLMeta for Plex (https://nflmeta.org/plex). It is included with the free NFLMeta plan, uses the same API key, and adds season posters, matchups, final scores, game recaps, players and coaches, and playoff and Super Bowl artwork. Gridironarr already names recordings the way the agent expects. Requires Plex Media Server 1.43.0 or newer.
+Choose what to monitor. After games finish, Gridironarr looks for releases on your Usenet indexers and sends matches to SABnzbd or NZBGet. You can also choose a release yourself. Already have games on disk? Rescan one season or your entire library to update the game counts.
 
-A free NFLMeta API key is required (https://nflmeta.org/sign-up). Usenet only: SABnzbd or NZBGet with at least one Newznab indexer; torrents are not supported. Gridironarr is a GPLv3 fork of Sonarr and is not affiliated with the NFL, Plex or the Sonarr project.</Overview>
+You need a free NFLMeta API key (https://nflmeta.org/sign-up), your own Usenet service, a Newznab indexer and SABnzbd or NZBGet. Gridironarr does not provide live streams or support torrents.
+
+Optional: NFLMeta for Plex (https://nflmeta.org/plex) adds team matchups, scores, recaps and playoff artwork using the same free key. The agent requires Plex Media Server 1.43.0 or newer.
+
+Gridironarr is open source (GPLv3) and is not affiliated with the NFL, Plex or the Sonarr project.</Overview>
   <Category>Downloaders: MediaApp:Video</Category>
   <WebUI>http://[IP]:[PORT:9191]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/philippebourdon/PBLabs/main/templates/gridironarr.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/philippebourdon/PBLabs/main/gridironarr.png</Icon>
-  <ExtraSearchTerms>nfl football gridiron sonarr usenet sabnzbd nzbget plex nflmeta sports recordings pblabs</ExtraSearchTerms>
+  <ExtraSearchTerms>nfl games american football gridiron sonarr arr sports automation playoffs super bowl usenet newznab sabnzbd nzbget plex nflmeta recordings pblabs</ExtraSearchTerms>
   <License>GPL-3.0</License>
   <MinVer>6.12.0</MinVer>
   <Requires>A free NFLMeta API key (https://nflmeta.org/sign-up), SABnzbd or NZBGet, and at least one Usenet (Newznab) indexer. The container runs as nobody:users (99:100), so the NFL library and downloads shares must be writable by that user. Optional: Plex Media Server, ideally with the NFLMeta for Plex agent (server 1.43.0 or newer).</Requires>

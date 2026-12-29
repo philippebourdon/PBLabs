@@ -38,6 +38,7 @@ Gridironarr is open source (GPLv3) and is not affiliated with the NFL, Plex or t
 - Pick seasons, teams, weeks or single games; nothing downloads until you pick.
 - Interactive release search for each game, and Rename all for existing recordings.
   </Changes>
+  <Video>https://www.youtube.com/watch?v=6_Se0UQ25JM</Video>
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/12-nfl-seasons.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/14-season-week-games.png</Screenshot>
   <Screenshot>https://raw.githubusercontent.com/philippebourdon/Gridironarr/gridironarr/docs/install/images/18-interactive-search.png</Screenshot>

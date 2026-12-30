@@ -27,6 +27,9 @@ Gridironarr is open source (GPLv3) and is not affiliated with the NFL, Plex or t
   <MinVer>6.12.0</MinVer>
   <Requires>A free NFLMeta API key (https://nflmeta.org/sign-up), SABnzbd or NZBGet, and at least one Usenet (Newznab) indexer. The container runs as nobody:users (99:100), so the NFL library and downloads shares must be writable by that user. Optional: Plex Media Server, ideally with the NFLMeta for Plex agent (server 1.43.0 or newer).</Requires>
   <Changes>
+### 2026-12-30
+- 0.1.5 adds Settings → Themes with 12 theme packs, live previews and saved preferences.
+
 ### 2026-12-29
 - 0.1.4 refreshes matched Plex games when Automatic spoiler protection ends. Enable library updates and use the same NFLMeta key.
 
